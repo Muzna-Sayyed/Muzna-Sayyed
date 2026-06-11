@@ -1,93 +1,128 @@
-<!-- ===================================== -->
-<!--   GitHub Profile | Muzna Sayyed        -->
-<!--   Theme Color: #5A2F43 (Vine/Wine)     -->
-<!-- ===================================== -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A2F43,100:8b4a63&height=220&section=header&text=Muzna%20Sayyed&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&size=24&pause=1000&color=5A2F43&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%7C+Fresher;Web+Development+%26+IoT+Projects;Learning+%7C+Building+%7C+Growing"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&size=24&pause=1000&color=5A2F43&center=true&vCenter=true&width=700&lines=B.Sc.+IT+Graduate;Aspiring+Software+Developer;Web+Development+%7C+Programming+%7C+Databases;Learning+%7C+Building+%7C+Growing"/>
 </p>
 
 ---
 
 ## 🌿 About Me
 
-I am a **Full Stack Developer (Fresher)** with practical knowledge of **web development** and **IoT-based systems**.  
-I focus on building **clean, scalable, and efficient solutions** while continuously improving my technical skills.
+B.Sc. Information Technology graduate with a CGPA of 8+, skilled in web development, programming, and database management. Passionate about building practical technology solutions, solving problems, and continuously learning new technologies. Eager to apply technical skills and contribute to innovative software development projects.
 
-I actively participate in **technical events**, debugging competitions, and **cyber security awareness programs**.
+---
+
+## 🎓 Education
+
+**Bachelor of Science in Information Technology (B.Sc. IT)**  
+**CGPA:** 8+  
+**College:** Chetana's Institute of Management and Research
 
 ---
 
 ## 🧑‍💻 Technical Skills
 
 ### 🌱 Frontend
-- HTML  
-- CSS  
-- JavaScript  
+- HTML5
+- CSS3
+- JavaScript
 
 ### 🌱 Backend
-- PHP  
-- ASP.NET  
+- PHP
+- ASP.NET
 
 ### 🌱 Databases
-- MySQL  
-- MongoDB  
+- MySQL
+- MongoDB
 
 ### 🌱 Programming Languages
-- Python  
-- C++  
-- Java  
-- C  
-- C#  
+- Python
+- Java
+- C++
+- C
+- C#
+
+### 🌱 Tools & Technologies
+- GitHub
+- Visual Studio Code
+- Jupyter Notebook
+- XAMPP
+- Turbo C++
 
 ---
 
 ## 🚀 Projects
 
-### 🌿 IoT Projects
-- **LED Matrix Display System**  
-  Implemented a dynamic LED matrix for real-time information display.
+### ❤️ Heart Disease Prediction System
+Developed a machine learning-based application that predicts the likelihood of heart disease using patient health parameters. Implemented data preprocessing, model training, and prediction analysis using Python.
 
-- **Smart Street Light System**  
-  Developed an automated street lighting solution to optimize energy usage.
+### 📡 Packet Capture Viewer
+Created a network packet analysis tool that visualizes and inspects captured network packets for educational and security purposes.
 
-- **Next-Gen Automatic Bus Ticketing System**  
-  Created an IoT-enabled automated ticketing system for efficient fare management.
+### 🛒 E-Commerce Website for Electronics Items
+Built a full-stack e-commerce application with database-driven product management, user authentication, and order processing features.
+
+### 🌿 LED Matrix Display System
+Implemented a dynamic LED matrix display for real-time information presentation.
+
+### 💡 Smart Street Light System
+Developed an automated street lighting solution to optimize energy consumption.
+
+### 🚌 Next-Generation Automatic Bus Ticketing System
+Created an IoT-enabled automated ticketing system for efficient fare collection and management.
 
 ---
 
-### 🌿 Web Development Project
-- **E-Commerce Website for Electronics Items**  
-  Built a full-stack e-commerce application with database-driven product management.
+## 🏅 Certifications
+
+- L&T Certification – Android Application Development
+- L&T Technical Training Certification
 
 ---
 
 ## 🏆 Achievements & Activities
 
-- 🥇 Participated in **inter-college technical events**
-- 🧩 Active participant in **debugging competitions**
-- 💡 Strong analytical and problem-solving skills
+- 🥇 Participated in Intercollegiate Python Debugging Competition
+- 🏅 Participated in Various Technical Events and Workshops
+- 🧩 Strong Problem-Solving and Debugging Skills
+- 💡 Active Learner with Interest in Emerging Technologies
 
 ---
 
-## 🤝 Social & Technical Outreach
+## 🤝 Community & Technical Outreach
 
-- 🎓 Conducted **cyber security awareness sessions** for **school and college students**
-- 🔐 Educated students on online safety and cyber threats
-- 🌍 Passionate about using technology for social impact
+- 🎓 Conducted Cyber Security Awareness Sessions for School and College Students
+- 🔐 Educated Students on Online Safety, Digital Privacy, and Cyber Threats
+- 🌍 Passionate About Using Technology for Social Impact
 
 ---
 
 ## 🌱 Career Objective
 
-To begin my career as a **Full Stack Developer**, applying my skills to real-world projects while continuously learning and growing professionally.
+To begin my professional career in Software Development and Information Technology, where I can apply my technical knowledge, contribute to innovative projects, and continuously enhance my skills while growing within the organization.
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/Muzna-Sayyed
+- LinkedIn: www.linkedin.com/in/muzna-sayyed-8b1b2234a
+- Email: your-email@example.com
 
 ---
 
 <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Muzna-Sayyed&show_icons=true&theme=default"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Muzna-Sayyed"/>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b4a63,100:5A2F43&height=80&section=footer&text=Learning+%7C+Building+%7C+Growing&fontSize=18&fontColor=ffffff"/>
 </p>
+```
