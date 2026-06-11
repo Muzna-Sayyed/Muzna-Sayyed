@@ -110,7 +110,7 @@ To begin my professional career in Software Development and Information Technolo
 
 - GitHub: https://github.com/Muzna-Sayyed
 - LinkedIn: www.linkedin.com/in/muzna-sayyed-8b1b2234a
-- Email: your-email@example.com
+- Email: muznahareem6@gmail.com
 
 ---
 
